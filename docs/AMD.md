@@ -26,7 +26,7 @@ Then, in the OARHT folder, inside WSL or Linux:
 ```bash
 python3 -m venv ~/oarht-venv
 . ~/oarht-venv/bin/activate
-pip install "gpuwm==2.9.2" eccodes==2.50.0
+pip install --find-links gpuwm-wheels.html "gpuwm==2.9.2" eccodes==2.50.0
 CUPY_INSTALL_USE_HIP=1 ROCM_HOME=/opt/rocm pip install cupy   # builds CuPy for your ROCm (10-30 min)
 python -m arhtmodelviewer serve 8830 --lan
 ```
